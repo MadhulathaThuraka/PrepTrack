@@ -114,8 +114,5 @@ PrepTrack aims to simplify placement preparation by bringing coding practice, ap
 
 B.Tech Computer Science and Engineering
 
-GitHub: https://github.com/YOUR_USERNAME
+GitHub: https://github.com/MadhulathaThuraka
 
----
-
-*Built as a full-stack project to improve placement preparation and productivity.*
